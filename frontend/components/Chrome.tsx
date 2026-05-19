@@ -11,7 +11,7 @@ export default function Chrome() {
       <div className="chrome-top">
         <Link className="chrome-brand" href="/">
           <span className="dot" />
-          QuoteForge
+          DocForge
         </Link>
         <div style={{ display: "flex", gap: "8px", alignItems: "center" }}>
           <Link className="w-btn ghost sm" href="/settings">

@@ -1,7 +1,7 @@
 """
 Tests for the analyzer and introspect modules.
 
-Run from quoteforge/backend/:
+Run from docforge/backend/:
     python -m pytest tests/test_analyzer.py -v
 
 Note: LLM-dependent tests are skipped when ANTHROPIC_API_KEY is not set.
@@ -30,7 +30,7 @@ def test_extract_text_repr_returns_string():
 def test_extract_text_repr_contains_company():
     """Text repr should contain the static company name."""
     result = extract_text_repr(FIXTURE)
-    assert "QuoteForge" in result
+    assert "DocForge" in result
 
 
 def test_extract_text_repr_contains_tokens():

@@ -1,7 +1,7 @@
 """
 Tests for the fill engine (app/docx/fill_engine.py).
 
-Run from quoteforge/backend/:
+Run from docforge/backend/:
     python -m pytest tests/test_fill_engine.py -v
 """
 

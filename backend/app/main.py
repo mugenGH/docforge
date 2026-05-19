@@ -1,5 +1,5 @@
 """
-QuoteForge FastAPI application.
+DocForge FastAPI application.
 
 Routes
 ------
@@ -46,7 +46,7 @@ from .llm.parse_notes import parse as parse_notes
 from .settings_store import load as load_runtime_settings, save as save_runtime_settings
 
 
-app = FastAPI(title="QuoteForge", version="1.0.0")
+app = FastAPI(title="DocForge", version="1.0.0")
 
 app.add_middleware(
     CORSMiddleware,

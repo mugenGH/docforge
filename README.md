@@ -1,4 +1,4 @@
-# QuoteForge
+# DocForge
 
 An AI-powered quotation document generator. Upload a Word (.docx) template, let the AI detect all variable fields, then generate filled quotes in seconds.
 
@@ -42,7 +42,7 @@ Word stores paragraph text split across multiple **runs** due to formatting
 boundaries. A single token like `{{client_name}}` can be spread across 3+
 runs: `{{`, `client_na`, `me}}`.
 
-**QuoteForge's approach:**
+**DocForge's approach:**
 
 - At **analysis time**: when injecting `{{token}}` placeholders into the
   document copy, the runs of the target paragraph are *consolidated* — the
@@ -69,7 +69,7 @@ This means token replacement is trivially safe and formatting-preserving.
 ### Backend
 
 ```bash
-cd quoteforge/backend
+cd docforge/backend
 
 # Copy and edit the environment file
 cp .env.example .env
@@ -91,7 +91,7 @@ Interactive docs: `http://localhost:8000/docs`
 ### Frontend
 
 ```bash
-cd quoteforge/frontend
+cd docforge/frontend
 
 # Install dependencies
 npm install
@@ -108,7 +108,7 @@ The UI will be available at `http://localhost:3000`.
 ### Running Tests
 
 ```bash
-cd quoteforge/backend
+cd docforge/backend
 python -m pytest tests/ -v
 ```
 
@@ -122,7 +122,7 @@ python -m pytest tests/ -v
 |---|---|---|
 | `ANTHROPIC_API_KEY` | _(required)_ | Your Anthropic API key |
 | `ANTHROPIC_MODEL` | `claude-haiku-4-5-20251001` | Claude model to use |
-| `DATABASE_URL` | `sqlite:///./quoteforge.db` | SQLAlchemy database URL |
+| `DATABASE_URL` | `sqlite:///./docforge.db` | SQLAlchemy database URL |
 | `STORAGE_DIR` | `./storage` | Directory for uploaded/generated files |
 | `NEXT_PUBLIC_API_URL` | `http://localhost:8000` | Frontend → backend URL |
 
@@ -131,7 +131,7 @@ python -m pytest tests/ -v
 ## Project Structure
 
 ```
-quoteforge/
+docforge/
   backend/
     app/
       main.py          FastAPI routes

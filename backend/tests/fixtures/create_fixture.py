@@ -4,7 +4,7 @@ Create tests/fixtures/sample_quote.docx programmatically.
 This script generates a pre-tokenized sample quotation document that can be
 used as both a test fixture and a demo template on first startup.
 
-Run from quoteforge/backend/:
+Run from docforge/backend/:
     python tests/fixtures/create_fixture.py
 """
 
@@ -32,7 +32,7 @@ def create_sample_quote() -> None:
     run.font.color.rgb = RGBColor(0x99, 0x99, 0x99)
 
     # ── Company name ──────────────────────────────────────────────────────────
-    company_para = doc.add_paragraph("QuoteForge Inc.")
+    company_para = doc.add_paragraph("DocForge Inc.")
     company_para.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     run = company_para.runs[0]
     run.bold = True

@@ -1,5 +1,5 @@
 /**
- * QuoteForge API client.
+ * DocForge API client.
  *
  * All functions communicate with the FastAPI backend.  The base URL is read
  * from the NEXT_PUBLIC_API_URL environment variable, falling back to

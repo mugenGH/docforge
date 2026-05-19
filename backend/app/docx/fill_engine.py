@@ -1,7 +1,7 @@
 """
 Fill engine: replace {{tokens}} in a tokenized .docx template.
 
-This module is the core of QuoteForge.  It performs two kinds of replacement:
+This module is the core of DocForge.  It performs two kinds of replacement:
 
 1. Scalar tokens  — {{client_name}}, {{quote_date}}, etc. — replaced in every
    paragraph in the document body and inside every table cell.

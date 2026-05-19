@@ -24,7 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "QuoteForge — AI-Powered Quotation Generator",
+  title: "DocForge — AI-Powered Quotation Generator",
   description:
     "Generate professional quotation documents in seconds with AI-powered field detection.",
 };

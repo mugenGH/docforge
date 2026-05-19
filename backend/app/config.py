@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     ANTHROPIC_MODEL: str = "claude-haiku-4-5-20251001"
     OPENAI_API_KEY: str = ""
     LLM_BASE_URL: str = ""  # for custom / self-hosted endpoints
-    DATABASE_URL: str = "sqlite:///./quoteforge.db"
+    DATABASE_URL: str = "sqlite:///./docforge.db"
     STORAGE_DIR: str = "./storage"
 
 
