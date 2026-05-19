@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+
+# Database
+*.db
+*.sqlite3
+
+# Storage (uploaded/generated files — not for version control)
+storage/
+
+# Environment & secrets
+.env.local
+.env.*.local
+backend/runtime_settings.json
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
